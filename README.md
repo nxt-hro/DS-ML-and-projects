@@ -1,5 +1,7 @@
 # My Machine Learning & Data Science Journey
 
+## Notice: I was facing some issue with this repo, so I had to delete and recreate it
+
 This repository documents my learning path in machine learning and data science — from the basics of pandas and data manipulation, all the way to building and deploying image classifiers. Still learning and improving every day.
 
 ---
